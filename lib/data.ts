@@ -293,23 +293,6 @@ export interface Highlight {
 
 export const highlights: Highlight[] = [
   {
-    id: 1,
-    type: "tweet",
-    label: "Leadership",
-    title: "Frontend Lead, SheCodes Africa UNN, 2024-2025",
-    embed: "1863518907073433881",
-    url: "https://x.com/perpetualuchec5/status/1863518907073433881",
-  },
-  {
-    id: 2,
-    type: "linkedin",
-    label: "Leadership",
-    title: "Technical Lead, GDGoC UNN, 2025-2026",
-    embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7500590539340185600?collapsed=1",
-    url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500590539340185600",
-    height: 627,
-  },
-  {
     id: 3,
     type: "youtube",
     label: "Media",
@@ -321,7 +304,7 @@ export const highlights: Highlight[] = [
     id: 4,
     type: "tweet",
     label: "Media",
-    title: "Featured my Founder Stories with Danny Amara",
+    title: "Told my Founder Stories with Danny Amara",
     embed: "2129889113566335232",
     url: "https://x.com/apostleofdesign/status/2129889113566335232",
   },
@@ -342,5 +325,22 @@ export const highlights: Highlight[] = [
     embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7504271317362380800?collapsed=1",
     url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7504271317362380800",
     height: 627,
+  },
+  {
+    id: 2,
+    type: "linkedin",
+    label: "Leadership",
+    title: "Technical Lead, GDGoC UNN, 2025-2026",
+    embed: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7500590539340185600?collapsed=1",
+    url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500590539340185600",
+    height: 627,
+  },
+  {
+    id: 1,
+    type: "tweet",
+    label: "Leadership",
+    title: "Frontend Lead, SheCodes Africa UNN, 2024-2025",
+    embed: "1863518907073433881",
+    url: "https://x.com/perpetualuchec5/status/1863518907073433881",
   },
 ]
