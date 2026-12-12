@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Home, User, FileText, Briefcase, MessageSquare, Mail } from "lucide-react"
+import { Home, User, FileText, Briefcase, MessageSquare, Mail, Trophy } from "lucide-react"
 import { navItems } from "@/lib/data"
 import { cn } from "@/lib/utils"
 
@@ -10,6 +10,7 @@ const iconMap = {
   User,
   FileText,
   Briefcase,
+  Trophy,
   MessageSquare,
   Mail,
 }

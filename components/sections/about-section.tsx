@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Monitor, Server, Database, Palette, Zap } from "lucide-react"
+import { Monitor, Server, Database, Palette, Zap, PenLine } from "lucide-react"
 import { SectionHeading } from "@/components/ui/section-heading"
 import { AnimatedCounter } from "@/components/ui/animated-counter"
 import { skills, stats, siteConfig } from "@/lib/data"
@@ -13,6 +13,7 @@ const iconMap = {
   Database,
   Palette,
   Zap,
+  PenLine,
 }
 
 export function AboutSection() {

@@ -120,6 +120,7 @@ export function PortfolioSection() {
                   github={project.github}
                   live={project.live}
                   demo={(project as any).demo}
+                  githubPrivate={(project as any).githubPrivate}
                   index={index}
                 />
               </motion.div>

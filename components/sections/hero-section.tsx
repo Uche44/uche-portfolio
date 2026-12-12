@@ -120,8 +120,8 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
                 className="bg-primary hover:bg-primary/90 text-primary-foreground px-6 py-3 rounded-full font-medium md:text-[18px] cursor-pointer"
               >
                 <a
-                  href="/Perpetual Asogwa Resume.pdf"
-                  download="Perpetual Asogwa Resume.pdf"
+                  href="/Perpetual Asogwa Software Engineer CV.pdf"
+                  download="Perpetual Asogwa Software Engineer CV.pdf"
                 >
                   Download Resume
                   <ArrowRight className="ml-2 w-4 h-4" />
@@ -159,9 +159,10 @@ export function HeroSection({ onNavigate }: HeroSectionProps) {
                 className="relative w-64 h-64 md:w-[27rem] md:h-[27rem] rounded-full overflow-hidden border-4 border-card shadow-2xl"
               >
                 <Image
-                  src="/me.jpg"
+                  src="/me.webp"
                   alt={siteConfig.name}
                   fill
+                  sizes="(min-width: 768px) 432px, 256px"
                   className="object-cover object-top"
                   priority
                 />

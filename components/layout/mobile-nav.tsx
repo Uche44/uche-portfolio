@@ -31,7 +31,7 @@ export function MobileNav({ activeSection, onNavigate }: MobileNavProps) {
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-full overflow-hidden border-2 border-primary">
             <Image
-              src="/me.jpg"
+              src="/me.webp"
               alt="Profile"
               width={40}
               height={40}
@@ -84,7 +84,7 @@ export function MobileNav({ activeSection, onNavigate }: MobileNavProps) {
               <div className="py-8 flex flex-col items-center border-b border-sidebar-border">
                 <div className="w-24 h-24 rounded-full overflow-hidden border-4 border-primary shadow-xl mb-4">
                   <Image
-                    src="/me.jpg"
+                    src="/me.webp"
                     alt="Profile"
                     width={96}
                     height={96}

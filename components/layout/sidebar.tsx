@@ -33,7 +33,7 @@ export function Sidebar({ activeSection, onNavigate, isVisible }: SidebarProps) 
         >
           <div className="w-28 h-28 rounded-full overflow-hidden border-4 border-primary shadow-xl">
             <Image
-              src="/me.jpg"
+              src="/me.webp"
               alt="Profile"
               width={112}
               height={112}

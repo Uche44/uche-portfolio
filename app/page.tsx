@@ -9,11 +9,12 @@ import { MobileNav } from "@/components/layout/mobile-nav"
 import { HeroSection } from "@/components/sections/hero-section"
 import { AboutSection } from "@/components/sections/about-section"
 import { BlogSection } from "@/components/sections/blog-section"
+import { HighlightsSection } from "@/components/sections/highlights-section"
 import { PortfolioSection } from "@/components/sections/portfolio-section"
 // import { TestimonialsSection } from "@/components/sections/testimonials-section"
 import { ContactSection } from "@/components/sections/contact-section"
 
-const sections = ["home", "about", "blog", "portfolio", "testimonials", "contact"]
+const sections = ["home", "about", "portfolio", "blog", "highlights", "contact"]
 
 export default function PortfolioPage() {
   const [activeSection, setActiveSection] = useState("home")
@@ -88,6 +89,7 @@ export default function PortfolioPage() {
         <AboutSection />
         <PortfolioSection />
         <BlogSection />
+        <HighlightsSection />
 
         {/* <TestimonialsSection /> */}
         <ContactSection />

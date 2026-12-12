@@ -13,6 +13,7 @@ interface ProjectCardProps {
   github?: string
   live?: string
   demo?: string
+  githubPrivate?: boolean
   className?: string
   index?: number
 }
@@ -25,6 +26,7 @@ export function ProjectCard({
   github, 
   live,
   demo,
+  githubPrivate,
   className,
   index = 0 
 }: ProjectCardProps) {
@@ -45,6 +47,7 @@ export function ProjectCard({
           src={image}
           alt={title}
           fill
+          sizes="(min-width: 1024px) 30vw, (min-width: 768px) 50vw, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-110"
         />
         
@@ -68,6 +71,15 @@ export function ProjectCard({
             
             {/* Action buttons */}
             <div className="flex flex-wrap gap-2.5 items-center">
+              {githubPrivate && !github && (
+                <span
+                  className="px-3.5 py-2 rounded-full bg-card/60 text-foreground/70 flex items-center gap-1.5 text-xs font-medium cursor-default"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <Github className="w-4 h-4" />
+                  Private Repo
+                </span>
+              )}
               {github && (
                 <a
                   href={github}
