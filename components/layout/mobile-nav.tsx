@@ -91,8 +91,12 @@ export function MobileNav({ activeSection, onNavigate }: MobileNavProps) {
                     className="object-cover"
                   />
                 </div>
-                <h3 className="font-display text-xl text-sidebar-foreground">PERPETUAL ASOGWA</h3>
-                <p className="text-sm text-sidebar-foreground/70">Fullstack Engineer</p>
+                <h3 className="font-display text-xl text-sidebar-foreground">
+                  PERPETUAL ASOGWA
+                </h3>
+                <p className="text-sm text-sidebar-foreground/70">
+                  Software Engineer
+                </p>
               </div>
 
               {/* Navigation */}
@@ -106,7 +110,7 @@ export function MobileNav({ activeSection, onNavigate }: MobileNavProps) {
                           "w-full text-left px-4 py-3 rounded-lg transition-all duration-200 text-sm font-medium",
                           activeSection === item.id
                             ? "bg-primary text-primary-foreground"
-                            : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-foreground"
+                            : "text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-foreground",
                         )}
                       >
                         {item.label}
@@ -120,5 +124,5 @@ export function MobileNav({ activeSection, onNavigate }: MobileNavProps) {
         )}
       </AnimatePresence>
     </>
-  )
+  );
 }

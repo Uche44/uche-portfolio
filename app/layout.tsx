@@ -6,7 +6,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: "Perpetual Asogwa | Fullstack Engineer Portfolio",
+  title: "Perpetual Asogwa | Software Engineer Portfolio",
   description:
     "Software engineer specializing in building exceptional digital experiences with modern technologies.",
   icons: {
