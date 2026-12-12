@@ -136,7 +136,7 @@ export const projects = [
     id: 8,
     title: "OluOra",
     description:
-      "A platform built for creators, with integrations for social media platforms.",
+      "A platform built for creators, that turns the commens on their videos in to content strategy.",
     image: "/projects/oluora.webp",
     category: ["fullstack"],
     tags: ["Fullstack", "Startup", "Creators"],
